@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+nav {
+    width: fit-content;
+    background-color: rgba(24, 23, 23, 0.74);
+    margin: auto;
+
+    margin-top: 12px;
+    border-radius: 33px;
+    border: 1px rgb(26, 25, 25) solid;
+
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+nav ul li {
+    color: white;
+    list-style: none;
+    font-size: 18px;
+    padding: 10px;
+    font-weight: 700;
+}
+
+.Home {
+    color: rgb(0, 92, 128);
+}
+
+.theme-btn {
+    background: transparent;
+    color: rgb(0, 0, 0);
+    border: 1px solid #212121;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* .theme-btn:hover {
+    background: #6c4bd3;
+    transform: rotate(20deg);
+} */
+
+.first {
+    height: 90vh;
+    width: 90vw;
+    border: 2px solid;
+
+    border-radius: 133px;
+    margin: auto;
+    background: linear-gradient(135deg,
+            #17152B,
+            #30205A,
+            #17152B);
+}
+
+.Hero {
+    margin-left: 20vmax;
+    margin-top: 8vmax;
+    display: flex;
+
+    font-size: 56px;
+    justify-content: flex-start;
+    align-items: center;
+
+    color: white;
+
+
+}
+
+.Hero span {
+    color: rgb(45, 45, 235);
+    padding: 0px 14px;
+}
+
+
+.front {
+    width: 50vw;
+    display: flex;
+    justify-content: center;
+
+    align-items: center;
+
+    font-size: 26px;
+    color: rgb(222, 162, 10);
+
+    padding: 12px 0px;
+    margin-left: 7vmax;
+
+
+
+}
+
+.Para {
+    width: 50vw;
+    display: flex;
+    justify-content: center;
+
+    align-items: center;
+    margin: auto;
+    font-size: 26px;
+    color: white;
+
+    padding: 12px 0px;
+}
+
+h5 {
+    color: grey;
+    font-size: 18px;
+    margin-left: 20vmax;
+}
+
+.buttom {
+    margin:6vmax;
+    margin-left: 20vmax;
+
+    
+}
+
+.Viewport {
+    padding: 14px 60px;
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+
+    border-radius: 11px;
+    font-size: 18px;
+}
+
+.More {
+    padding: 14px 60px;
+    border: 1px solid black;
+    border-radius: 12px;
+
+    color: rgb(255, 241, 241);
+    margin: 12px;
+    font-size: 18px;
+
+}
